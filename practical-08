@@ -1,0 +1,186 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRACTICAL-08</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(black);
+    background-size: 400% 400%;
+    animation: bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+    0%{background-position:left;}
+    100%{background-position:right;}
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    color:white;
+}
+
+header h1{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+
+.card{
+    position:relative;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    padding:20px;
+    background:linear-gradient(to top,rgba(0,0,0,0.8),transparent);
+    color:white;
+    text-align:center;
+    opacity:0;
+    transition:0.4s;
+}
+
+.overlay h3{
+    font-size:22px;
+}
+
+/* Hover Effect */
+.card:hover img{
+    transform:scale(1.1);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card:hover .overlay{
+    opacity:1;
+}
+
+
+footer{
+    text-align:center;
+    color:white;
+    padding:15px;
+    font-size:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Khushi Dambhare</h1>
+<h2>CS25023</h2>
+    <h1>Tourist Places in India</h1>
+    <p>Explore Beautiful Destinations Across India</p>
+</header>
+
+<section class="gallery">
+
+    <div class="card">
+        <img src="tajmahal.jpg">
+        <div class="overlay"><h3>Taj Mahal, Agra</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="gateway.jpg">
+        <div class="overlay"><h3>Gateway of India, Mumbai</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="hawamahal.jpg">
+        <div class="overlay"><h3>Hawa Mahal, Jaipur</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="keralabackwater.jpg">
+        <div class="overlay"><h3>Kerala Backwaters</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="goabeach.jpg">
+        <div class="overlay"><h3>Goa Beach</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="ladakhmountain.jpg">
+        <div class="overlay"><h3>Ladakh Mountains</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="varanasighat.jpg">
+        <div class="overlay"><h3>Varanasi Ghat</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="goldentemple.jpg">
+        <div class="overlay"><h3>Golden Temple, Amritsar</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="mysorepalace.jpg">
+        <div class="overlay"><h3>Mysore Palace</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="ootyhills.jpg">
+        <div class="overlay"><h3>Ooty Hills</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="indiagate.jpg">
+        <div class="overlay"><h3>India Gate, Delhi</h3></div>
+    </div>
+
+    <div class="card">
+        <img src="andaman&nikobar.jpg">
+        <div class="overlay"><h3>Andaman & Nicobar</h3></div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Tourist Places in India | HTML Practical</p>
+</footer>
+
+</body>
+</html>
